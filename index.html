@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Feedback Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header-top">
+      <h1>Submit Feedback / Report</h1>
+      <div class="theme-switch-wrapper">
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggle">
+          <span class="slider"></span>
+        </label>
+        <span class="switch-label">Night Mode</span>
+      </div>
+    </div>
+    <p class="desc">You can send feedback anonymously. Your message will be saved securely.</p>
+
+    <form id="feedbackForm">
+      <label for="name">Name (Optional)</label>
+      <input type="text" id="name" placeholder="Enter your name (or leave blank)">
+
+      <label for="message">Message *</label>
+      <textarea id="message" placeholder="Write your feedback..." required></textarea>
+
+      <button type="submit">Submit</button>
+      <p id="status"></p>
+    </form>
+
+    <a class="admin-link" href="admin.html">Go to Admin Page</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

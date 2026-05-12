@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Reports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header-top">
+      <h1>Admin Dashboard</h1>
+      <div class="theme-switch-wrapper">
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggle">
+          <span class="slider"></span>
+        </label>
+        <span class="switch-label">Night Mode</span>
+      </div>
+    </div>
+    <p class="desc">View submitted feedback messages below.</p>
+
+    <button id="clearAllBtn" class="danger">Clear All Reports</button>
+
+    <div id="reportList"></div>
+
+    <a class="admin-link" href="index.html">Back to Submit Page</a>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
